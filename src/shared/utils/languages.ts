@@ -7,6 +7,7 @@ export const languageEnglishNameMap: Record<LanguageVarious, string> = {
   'es-ES': 'Spanish',
   'fr-FR': 'French',
   'it-IT': 'Italian',
+  'ar-SA': 'Arabic',
   'ja-JP': 'Japanese',
   'ko-KR': 'Korean',
   'pl-PL': 'Polish',
@@ -23,6 +24,7 @@ export const languageEnglishNameMap: Record<LanguageVarious, string> = {
 
 /** Native-script display name for each language — mirrors the labels in AppearanceSettings' language picker. */
 export const languageNativeNameMap: Record<LanguageVarious, string> = {
+  'ar-SA': 'العربية',
   'zh-CN': '中文',
   'zh-TW': '中文（繁体）',
   'cs-CZ': 'Čeština',

@@ -110,6 +110,7 @@ export enum ThemeMode {
 
 /** 有限的UI语言 */
 export type LanguageVarious =
+  | 'ar-SA'
   | 'zh-CN'
   | 'zh-TW'
   | 'cs-CZ'

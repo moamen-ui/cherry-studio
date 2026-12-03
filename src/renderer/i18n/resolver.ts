@@ -1,3 +1,4 @@
+import 'dayjs/locale/ar'
 import 'dayjs/locale/cs'
 import 'dayjs/locale/de'
 import 'dayjs/locale/el'
@@ -31,6 +32,7 @@ const logger = loggerService.withContext('I18N')
 // chunk, so a window entry bundles zero translation JSON up front — i18next pulls
 // the current language (and the en-US fallback) on demand inside initI18n().
 const localeLoaders = {
+  'ar-SA': () => import('./locales/ar-sa.json'),
   'en-US': () => import('./locales/en-us.json'),
   'zh-CN': () => import('./locales/zh-cn.json'),
   'zh-TW': () => import('./locales/zh-tw.json'),
@@ -62,6 +64,7 @@ export const getLanguageCode = async () => {
 // Map i18n language codes to dayjs locale codes
 const dayjsLocaleMap: Record<string, string> = {
   'en-US': 'en',
+  'ar-SA': 'ar',
   'ja-JP': 'ja',
   'ko-KR': 'ko',
   'ru-RU': 'ru',

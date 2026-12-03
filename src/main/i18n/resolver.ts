@@ -4,6 +4,7 @@ import { application } from '@application'
 import type { LanguageVarious } from '@shared/data/preference/preferenceTypes'
 import { defaultLanguage } from '@shared/utils/languages'
 
+import arSA from './locales/ar-sa.json'
 import csCZ from './locales/cs-cz.json'
 import deDE from './locales/de-de.json'
 import elGR from './locales/el-gr.json'
@@ -25,6 +26,7 @@ import ZhTw from './locales/zh-tw.json'
 
 const locales = Object.fromEntries(
   [
+    ['ar-SA', arSA],
     ['en-US', EnUs],
     ['zh-CN', ZhCn],
     ['zh-TW', ZhTw],

@@ -14,7 +14,8 @@
       "tr-tr": "sağlayıcı",
       "pl-pl": "dostawca",
       "th-th": "ผู้ให้บริการ",
-      "ko-kr": "제공자"
+      "ko-kr": "제공자",
+      "ar-sa": "مزوّد"
     },
     "Assistant": {
       "note": "A user-configured chat persona (system prompt + model settings). Distinct from Agent.",
@@ -24,7 +25,8 @@
       "tr-tr": "asistan",
       "pl-pl": "asystent",
       "th-th": "ผู้ช่วย",
-      "ko-kr": "어시스턴트"
+      "ko-kr": "어시스턴트",
+      "ar-sa": "مساعد"
     },
     "Agent": {
       "note": "An autonomous coding agent with tool access and its own session, not a synonym for Assistant.",
@@ -34,7 +36,8 @@
       "tr-tr": "ajan",
       "pl-pl": "agent",
       "th-th": "เอเจนต์",
-      "ko-kr": "에이전트"
+      "ko-kr": "에이전트",
+      "ar-sa": "وكيل"
     },
     "Knowledge Base": {
       "note": "A user-built document collection queried via retrieval.",
@@ -46,7 +49,8 @@
       "tr-tr": "bilgi tabanı",
       "pl-pl": "baza wiedzy",
       "th-th": "ฐานความรู้",
-      "ko-kr": "지식 베이스"
+      "ko-kr": "지식 베이스",
+      "ar-sa": "قاعدة المعرفة"
     },
     "Topic": {
       "note": "One conversation thread inside an assistant, comparable to a chat in other clients.",
@@ -56,17 +60,20 @@
       "tr-tr": "konu",
       "pl-pl": "temat",
       "th-th": "หัวข้อ",
-      "ko-kr": "대화"
+      "ko-kr": "대화",
+      "ar-sa": "محادثة"
     },
     "Workspace": {
       "note": "An agent workspace containing its working files; distinguish it from a generic work area.",
       "ko-kr": "워크스페이스",
-      "zh-cn": "工作区"
+      "zh-cn": "工作区",
+      "ar-sa": "مساحة العمل"
     },
     "Context": {
       "note": "Information supplied to an LLM, not a generic situational context.",
       "ko-kr": "컨텍스트",
-      "zh-cn": "上下文"
+      "zh-cn": "上下文",
+      "ar-sa": "السياق"
     }
   }
 }
